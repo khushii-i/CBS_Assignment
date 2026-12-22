@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="#home">StudyHub</a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div>
+        <h1>Learn smarter, together.</h1>
+        <p>Notes, mentors and practice tests for students in one place.</p>
+        <a class="btn" href="#features">Explore Features</a>
+      </div>
+      <div class="hero-card">
+        <h3>This week</h3>
+        <ul>
+          <li>DSA practice test</li>
+          <li>React workshop</li>
+          <li>Mentor session</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <h2>Features</h2>
+      <div class="grid">
+        <article class="card"><h3>Notes Library</h3><p>Subject-wise notes shared by students.</p></article>
+        <article class="card"><h3>Mentor Connect</h3><p>Book doubt sessions with seniors.</p></article>
+        <article class="card"><h3>Mock Tests</h3><p>Practice tests to prepare for exams and placements.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <h2>Contact Us</h2>
+      <form class="form" action="#" onsubmit="alert('Thank you! We will contact you soon.'); this.reset(); return false;">
+        <label for="name">Name</label>
+        <input id="name" type="text" required>
+        <label for="email">Email</label>
+        <input id="email" type="email" required>
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" required></textarea>
+        <button class="btn" type="submit">Send Inquiry</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>StudyHub 2026</footer>
+</body>
+</html>
